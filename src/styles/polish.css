@@ -1,0 +1,62 @@
+/* Match the chart labels and empty-state typography in the supplied design. */
+.axis span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 13px;
+}
+.axis img {
+  width: 10px;
+  height: 10px;
+}
+.empty-average .average-title {
+  text-transform: none;
+}
+.auth-card h1:focus {
+  outline: none;
+}
+.auth-switch button:hover {
+  text-decoration: underline;
+}
+.dropdown button:hover {
+  background: #f5f5ff;
+}
+.upload-button:hover {
+  background: #f5f5ff;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}
+.greeting h1,
+.trends h2,
+.feeling h2,
+.sleep-card h2 {
+  font-weight: 700;
+}
+.chart-scroll {
+  padding-bottom: 12px;
+}
+.average-box {
+  position: relative;
+  background-image: none;
+  overflow: hidden;
+}
+.average-box::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 61px;
+  background: url("/assets/images/bg-pattern-averages.svg") left center
+    no-repeat;
+  pointer-events: none;
+}
+.average-box > * {
+  position: relative;
+  z-index: 1;
+}

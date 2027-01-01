@@ -1,0 +1,26 @@
+@font-face {
+  font-family: Reddit;
+  src: url("/assets/fonts/Reddit_Sans/RedditSans-VariableFont_wght.ttf");
+}
+@font-face {
+  font-family: Reddit;
+  src: url("/assets/fonts/Reddit_Sans/RedditSans-Italic-VariableFont_wght.ttf");
+  font-style: italic;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Reddit, sans-serif;
+  color: #21214d;
+}
+button {
+  cursor: pointer;
+}
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #4865db;
+  outline-offset: 3px;
+}

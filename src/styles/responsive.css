@@ -1,0 +1,92 @@
+@media (max-width: 900px) {
+  .page {
+    padding: 32px 32px 60px;
+  }
+  .today-grid {
+    grid-template-columns: 1fr;
+  }
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+  .averages {
+    flex-direction: row;
+  }
+  .averages > div {
+    min-width: 0;
+  }
+  .greeting h1 {
+    font-size: 46px;
+  }
+  .trends {
+    overflow: hidden;
+  }
+}
+@media (max-width: 600px) {
+  .page {
+    padding: 24px 16px 48px;
+  }
+  .logo {
+    width: 150px;
+  }
+  .greeting {
+    margin: 48px 0 32px;
+  }
+  .greeting > p {
+    font-size: 24px;
+  }
+  .greeting h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin: 12px 0;
+  }
+  .greeting time {
+    font-size: 16px;
+  }
+  .log-button {
+    margin-top: 32px;
+    width: 100%;
+  }
+  .today-grid,
+  .dashboard {
+    gap: 20px;
+  }
+  .feeling {
+    height: 300px;
+    padding: 24px;
+  }
+  .feeling span {
+    font-size: 24px;
+  }
+  .feeling h2 {
+    font-size: 32px;
+  }
+  .big-mood {
+    width: 200px;
+    height: 200px;
+    right: -10px;
+    bottom: -20px;
+  }
+  .quote {
+    max-width: 170px;
+  }
+  .quote p {
+    font-size: 15px;
+  }
+  .averages {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .trends {
+    padding: 24px 16px;
+  }
+  .trends h2 {
+    font-size: 24px;
+  }
+  .modal {
+    padding: 28px 20px;
+  }
+  .modal h2 {
+    font-size: 28px;
+  }
+}
